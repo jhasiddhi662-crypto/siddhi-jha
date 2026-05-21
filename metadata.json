@@ -1,0 +1,6 @@
+{
+  "name": "Zemato",
+  "description": "Premium food delivery and table booking experience with earthy Natural Tones design aesthetics",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
